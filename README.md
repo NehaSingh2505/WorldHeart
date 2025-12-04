@@ -71,7 +71,7 @@ heart-disease-app/
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/arpit58/WorldHeart.git
+git clone https://github.com/NehaSingh2505/WorldHeart.git
 cd WorldHeart
 ```
 
